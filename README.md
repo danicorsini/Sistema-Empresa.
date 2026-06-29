@@ -1,5 +1,4 @@
 # Sistema-Empresa.
 
-
-<h1>ERRO CRÍTICO 500: SISTEMA FORA DO AR</h1>
+MINHA-CHAVE-SECRETA     🔒  ....................   👁
 
