@@ -1,5 +1,6 @@
 # Sistema-Empresa.
 
-MINHA-CHAVE-SECRETA                                                                     🔒  ....................   👁
+MINHA-CHAVE-SECRETA            
+🔒  . . . . . . . . . . . . . . . . . . . .   👁
 
 
